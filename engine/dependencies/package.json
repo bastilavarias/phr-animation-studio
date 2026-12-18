@@ -1,0 +1,1 @@
+{"name":"animation-studio-dependencies","version":"1.0.0","private":true,"dependencies":{"puppeteer-core":"26.1.0","three":"0.187.0","three-legacy":"npm:three@0.160.1"}}

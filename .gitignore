@@ -1,0 +1,32 @@
+# Machine-local configuration
+config/dependencies.json
+.env
+.env.*
+
+# Installed runtimes, packages, and models
+engine/dependencies/node_modules/
+engine/dependencies/.venv/
+engine/dependencies/kokoro/
+engine/dependencies/lourd-asr/
+engine/dependencies/ffmpeg/
+engine/dependencies/edge-tts/
+skills/**/node_modules/
+**/__pycache__/
+*.py[cod]
+
+# Generated assets, working caches, logs, and outputs
+assets/*
+!assets/.gitkeep
+!assets/registry.example.json
+cache/*
+!cache/.gitkeep
+logs/*
+!logs/.gitkeep
+output/*
+!output/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.bak
+*.log

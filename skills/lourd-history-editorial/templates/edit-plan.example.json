@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "review_blockers": [],
+  "sources": {
+    "host": {
+      "path": "media/host-cfr.mp4",
+      "credit": "Owner recording",
+      "rights": "Owner supplied"
+    },
+    "support": {
+      "path": "media/support-cfr.mp4",
+      "credit": "Example only",
+      "rights": "Replace with verified rights"
+    }
+  },
+  "edits": [
+    {
+      "source": "host",
+      "kind": "video",
+      "track": 1,
+      "in": 0,
+      "out": 180,
+      "at": 0,
+      "reason": "Presenter"
+    },
+    {
+      "source": "host",
+      "kind": "audio",
+      "track": 1,
+      "in": 0,
+      "out": 180,
+      "at": 0,
+      "reason": "Continuous dialogue"
+    },
+    {
+      "source": "support",
+      "kind": "video",
+      "track": 2,
+      "in": 0,
+      "out": 90,
+      "at": 60,
+      "reason": "Contextual cutaway"
+    }
+  ]
+}

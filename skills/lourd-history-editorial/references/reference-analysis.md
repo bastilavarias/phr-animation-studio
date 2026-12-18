@@ -1,0 +1,4 @@
+# Reference analysis
+https://www.youtube.com/watch?v=MjHhQTYFC2I — Mga hudas sa kasaysayan ng Pilipinas, History with Lourd, TV5 News Philippines.
+Observed through desktop playback and sampled screenshots, not continuous audiovisual audit. Early establishing grass/cross image, outdoor presenter and theatrical costumed group; interviews; textured sepia portraits, dashed route and Guam arrow; credited historical film; photographic heads on illustrated bodies with comic bubbles and photographic building background; presenter at historic building; later interviews. No verified full transcript, exact shot durations or audio analysis.
+Transfer: presenter as anchor, context/evidence/explanation as separate visual functions, deliberate humorous inserts, outside perspectives. Apply to technology, politics, society, economy and history. Do not reuse source footage or branding without rights. Timing and audio guidance are our proposed creative choices.

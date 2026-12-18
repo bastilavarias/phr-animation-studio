@@ -1,0 +1,11 @@
+{
+  "defaultProject": "standalone",
+  "defaultFormat": "mp4",
+  "defaultResolution": "1080p",
+  "defaultAspect": "16:9",
+  "defaultFps": 30,
+  "maxConcurrentRenders": 1,
+  "temporaryRetention": "delete after completed, failed or cancelled jobs",
+  "failedLogDirectory": "logs"
+}
+

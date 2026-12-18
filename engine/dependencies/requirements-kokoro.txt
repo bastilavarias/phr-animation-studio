@@ -1,0 +1,6 @@
+kokoro==0.9.4
+soundfile>=0.12.1
+misaki[en]
+transformers<5
+espeakng-loader
+huggingface_hub>=0.25.0

@@ -1,0 +1,11 @@
+{
+  "Node": "/path/to/node",
+  "Python": "/path/to/python3",
+  "VenvPython": "/path/to/engine/dependencies/.venv/bin/python",
+  "FFmpeg": "/path/to/ffmpeg",
+  "FFprobe": "/path/to/ffprobe",
+  "Browser": "/path/to/chrome-or-chromium-or-edge-or-brave",
+  "NVENC": false,
+  "KokoroPython": null,
+  "AsrPython": null
+}
